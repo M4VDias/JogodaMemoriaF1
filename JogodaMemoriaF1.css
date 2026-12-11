@@ -6,6 +6,11 @@
     box-sizing: border-box;
 }
 
+h1 {
+    font-size: 48px;
+    color: white;
+    text-align: center;
+}
 body {
     height: 100vh;
     display: flex;
