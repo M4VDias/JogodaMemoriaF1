@@ -9,21 +9,13 @@
 body {
     height: 100vh;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
     background: #3a3a3a;
-}
-
-h1 {
-    margin-bottom: 20px;
 }
 
 .memory-game {
     width: 640px;
     height: 640px;
-    margin: 0;
+    margin: auto;
     display: flex;
     flex-wrap: wrap;
 }
@@ -68,7 +60,7 @@ h1 {
 .memory-game {
     width: 640px;
     height: 640px;
-    margin: 0;
+    margin: auto;
     display: flex;
     flex-wrap: wrap;
     perspective: 1000px;
